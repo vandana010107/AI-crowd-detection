@@ -1,0 +1,9 @@
+opencv-python
+ultralytics
+supervision
+numpy
+pandas
+matplotlib
+scikit-fuzzy
+tensorflow
+scikit-learn
